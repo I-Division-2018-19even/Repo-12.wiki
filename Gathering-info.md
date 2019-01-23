@@ -1,1 +1,0 @@
-# **_Gathering Information_**
