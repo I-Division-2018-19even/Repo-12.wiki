@@ -1,3 +1,13 @@
- # Information
-## project based
-### explro
+# Rangoli Making Machine
+ Rangoli is the Indian tradition and now a days the people are not having that much of time draw a Rangoli in front of their home and for that Rangoli making machine(bot) is the easiest solution. This Bot is cot efficient and portable and user friendly too.
+
+**Rangoli making machine basically works in following functions**
+
+1. Movement of container in X and Y axis.
+2. Opening and closing of flap.
+3. Movement of container can be done by two DC motors, and DC motors rotates the pulleys due to which movement is done in X 
+   and Y axis.
+4. Opening and closing flap in mechanism flap is attached to the servo motor and when servo motor rotates,then flap will be 
+   opened and closed.
+ 
+_**Working of sand art project**_
