@@ -13,3 +13,6 @@
 _**Working of sand art project**_
 
 https://youtu.be/eudffGy1EMk
+
+![rangoli making](https://user-images.githubusercontent.com/46932508/51797419-477eb300-2229-11e9-9bf6-bf46712da6f7.png)
+
