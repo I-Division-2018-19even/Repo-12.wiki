@@ -17,8 +17,7 @@ https://youtu.be/eudffGy1EMk
 ![rangoli making](https://user-images.githubusercontent.com/46932508/51797419-477eb300-2229-11e9-9bf6-bf46712da6f7.png)
 
 
-Parts used in this machine
-Parts used in this machine
+**Parts being used in this machine**
 
 Sl. No.|components or parts used|Mechanism/working principle
 -|-|-
@@ -27,3 +26,4 @@ Sl. No.|components or parts used|Mechanism/working principle
 3.|Bluetooth|It helps for communication.
 4.|Arduino mega|It helps for the storing of the commands/data for execution.
 
+**Material Required :**
