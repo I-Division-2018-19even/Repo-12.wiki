@@ -1,5 +1,6 @@
 # Problem Definition 
 **Need Statement: Rangoli Drawing Machine**
+
 **1.Question asked to client/user for arriving at objectives,functions and constrains.**
 
 Sr.No:-|Questions|Answer|Objective|Constrain|Function
@@ -59,8 +60,13 @@ Objectives(1.1)
 
 # Problem definition(1.2)
 
- Design a robot such that it should not cost more than 4000 and the maximum size of the robot should 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors.
+ Design a robot such that it should not cost more than Rs.4000 and the maximum size of the robot should 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors of rangoli.
 
 **Functions(1.3)**
-1.It should draw neat and clear Rangoli.
+1. It should draw neat and clear Rangoli.
+2. Minimum three patterns it should draw.
+3. The robot should be automated by wireless device
+4. Flow of sand should be automatic.
 
+#Problem Definition(1.3)
+ 
