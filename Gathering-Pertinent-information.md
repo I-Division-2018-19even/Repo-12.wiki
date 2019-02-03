@@ -2,22 +2,40 @@
  A rangoli drawing machine is a machine which draws rangoli a traditional art form used for decoration in India which involves creating beautiful patterns using coarse rangoli powder. Colours are also used to make the patterns more attractive
 
 ## Existing Solutions
-Although direct solutions are very few many indirect solutions are available which can be modified to arrive at the desired solution. Examples of such solutions are as follows:
+Although direct solutions are very few ,many indirect solutions are available which can be modified to arrive at the desired solution. Examples of such solutions are as follows:
 
-### 1) X-Y Plotters
-X- Y plotter is a two – axis machine which can produce accurate designs with a drawing tool such as pen.
+### 1) Manual Methods
+Since ages rangoli is done by hand grabbing a pinch of rangoli powder using index finger and thumb and slowly releasing it from hand and making unifor lines/curves to fabricate beautiful patterns .Colour are used to make the rangoli attractive.
+They are some simple devices available in the market which are used to create neat and accurate designs in minimal time . such as rangoli pens and stencils.
+
+![Fig 1. Rangoli Pen](https://user-images.githubusercontent.com/46948118/52176324-2db80f80-27d7-11e9-81d5-e8a3c3dfb3db.jpg)
+
+Fig 1.Rangoli pen
+
+![Fig 2.Rangoli Stencil](https://user-images.githubusercontent.com/46948118/52176359-9b643b80-27d7-11e9-868c-654ba245ca6a.jpeg)
+
+Fig 2.Rangoli Stencil
+
+### 2) X-Y Plotters
+X-Y plotter is a two – axis machine which can produce accurate designs with a drawing tool such as pen.
 
 ![X - Y Plotter](https://user-images.githubusercontent.com/46948118/52174487-6ac1d900-27ba-11e9-9851-3adadddeb37d.jpg)
 
-### 2) Cycloid Drawing Machine
+Fig 3.X-Y plotter
+
+### 3) Cycloid Drawing Machine
 It is another type of drawing machine created by joe freedman is a gear driven device used to produce wonder drawing but as the name suggest only cycloidal images can be created by using the machine.
 
 ![Cycloid Drawing Machine](https://user-images.githubusercontent.com/46948118/52174804-7a8fec00-27bf-11e9-830e-b37ed90e27a7.jpg)
 
-### 3) Sand Printing Machine
+Fig 4.Cycloid drawing machine
+
+### 4) Sand Printing Machine
 The mechanism used in sand printing machines is almost similar to normal paper printing machine. Sand printing machine creates impressions on flat layer of sand. An altered version of this machine can be used to create beautiful and wonderful rangoli patterns.
 
 ![Sand Printer](https://user-images.githubusercontent.com/46948118/52174832-ed00cc00-27bf-11e9-93a8-1b6b98e03b22.jpg)
+
+Fig 5.Sand printing machine
 
 ## DIY PROJECTS:
 ### 1) Rangoli Drawig bot
