@@ -14,6 +14,7 @@ Sl.No:-|Questions
 9.|What kind of line should be drawn in this machine?
 10.|Does this machine should work on electricity or battery?
 11.|How much ground clearance should be there between machine and ground?
+12.|Who all are going to use this machine?
 
 **2.Answers**
 
@@ -30,3 +31,4 @@ Sl.No:-|Answers|Objective|Constrain|Function
 9.|It should draw at least one straight line along with curved line.
 10.|Machine should work on battery.
 11.|Minimum of 2 inches of distance should be maintained from ground.
+12.|User friendly, even illiterate people should be able use.
