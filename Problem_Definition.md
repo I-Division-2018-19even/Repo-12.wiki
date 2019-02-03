@@ -34,3 +34,33 @@ Affordable|0|***|0|1|1|2
 Safety|0|1|***|1|1|3
 Time Reducing|0|0|0|***|1|1
 Stability|0|0|0|0|***|0
+
+_**Ranking As per Priority**_
+1. User friendly
+2. Safety
+3. Affordable
+4. time reducing
+5. Stability 
+
+As per opinion of client and survey The problem definition can be formulated as
+Objectives(1.1)
+1.The robot should be quick
+2. Movement should be properly
+3. The robot should be easily understandable by the operator
+4. The robot should be able to draw many designs
+ 
+# Problem Definition 1.1
+ The movement of robot should be properly. & The robot should be easily understandable by the operator, here the robot should be able to do many different patterns and designs.
+
+**Constraints(1.2)**
+1. The robot should not cost more than Rs. 4000.
+2. The robot should not be more than 2*2 feet.
+3. The cone should have the capacity to contain 3 k.g.
+
+# Problem definition(1.2)
+
+ Design a robot such that it should not cost more than 4000 and the maximum size of the robot should 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors.
+
+**Functions(1.3)**
+1.It should draw neat and clear Rangoli.
+
