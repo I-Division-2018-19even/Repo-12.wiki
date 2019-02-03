@@ -17,8 +17,9 @@ Sr.No:-|Questions|Answer|Objective|Constrain|Function
 10.|Does this machine should work on electricity or battery?|Machine should work on battery.||***
 11.|How much ground clearance should be there between machine and ground?|Minimum of 2 inches of distance should be maintained from ground.|***
 12.|Who all are going to use this machine?|User friendly, even illiterate people can use.|***
-13.|How this machine should be handled?|Using bluetooth movement should be done|*** 
-**From above chart the salient objectives of this machine are**
+13.|How this machine should be handled?|Using Bluetooth, movement should be done|*** 
+
+_**From above chart the salient objectives of this machine are**_
 
 Sr.No.|Objectives
 -|-
@@ -51,22 +52,24 @@ Objectives(1.1)
 4. The robot should be able to draw many designs
  
 # Problem Definition 1.1
- The movement of robot should be properly. & The robot should be easily understandable by the operator, here the robot should be able to do many different patterns and designs.
+_ The movement of robot should be properly. & The robot should be easily understandable by the operator, here the robot should be able to do many different patterns and designs._
 
-**Constraints(1.2)**
+_**Constraints(1.2)**_
 1. The robot should not cost more than Rs. 4000.
 2. The robot should not be more than 2*2 feet.
 3. The cone should have the capacity to contain 3 k.g.
 
 # Problem definition(1.2)
 
- Design a robot such that it should not cost more than Rs.4000 and the maximum size of the robot should 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors of rangoli.
+_ Design a robot such that it should not cost more than Rs.4000 and the maximum size of the robot should 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors of rangoli._
 
-**Functions(1.3)**
+_**Functions(1.3)**_
 1. It should draw neat and clear Rangoli.
 2. Minimum three patterns it should draw.
 3. The robot should be automated by wireless device
 4. Flow of sand should be automatic.
 
-#Problem Definition(1.3)
+# Problem Definition(1.3)
+
+ _The boy wants to participate in a Rangoli Drawing competition but he can not draw rangoli So we are going to make a Rangoli making machine which is user friendly so that even small children or illiterate people can be able to use this. This robot should not cost more than Rs.4000.It should be portable as well as stable.This robot should able store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer buzzing system._
  
