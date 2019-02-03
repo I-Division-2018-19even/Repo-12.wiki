@@ -19,6 +19,46 @@ The mechanism used in sand printing machines is almost similar to normal paper p
 
 ![Sand Printer](https://user-images.githubusercontent.com/46948118/52174832-ed00cc00-27bf-11e9-93a8-1b6b98e03b22.jpg)
 
+## DIY PROJECTS:
+### 1) Rangoli Drawig bot
+
+http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+
+### 2) x-y plotter
+An X–Y plotter is a plotter that operates in two axes of motion ("X" and "Y") in order to draw continuous vector graphics. The term was used to differentiate it from standard plotters which had control only of the "y" axis, the "x" axis being continuously fed to provide a plot of some variable with time.
+
+https://www.instructables.com/id/X-Y-Plotter/
+
+https://www.instructables.com/id/How-to-make-a-XY-plotter-with-Makeblock/
+
+https://www.instructables.com/id/4xiDraw/
+
+### 3) Vertical x-y plotter
+As the name suggests the feature that makes vertical x-y plotter different from normal x-y plotter is that it draws on vertical surfaces. And the mechanism is also a bit different from normal x-y plotter.
+
+https://www.youtube.com/watch?v=T0jwdrgVBBc&vl=en
+
+https://www.instructables.com/id/SIMPLEST-Arduino-Vertical-Plotter/
+
+https://www.hackster.io/fredrikstridsman/stringent-the-15-wall-plotter-d965ca
+
+ ### 4) Cycloid Drawing Machine
+This gear driven machine can be rearranged in many ways and can produce some complex artwork. Just by interchanging the gears of various sizes and adjusting the fulcrum produces some amazing designs
+
+https://www.youtube.com/watch?v=xp7MkqE4xIw
+
+https://www.youtube.com/watch?v=1DCZA3yDzxo&t=3s
+
+https://www.youtube.com/watch?v=290ZUcDtaFE
+
+### 5)	Drawing machine
+
+https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
+
+https://www.youtube.com/watch?v=q9-Cso7K0Co
+
+https://www.youtube.com/watch?v=qOcFgiuLx3k
+
 **Rangoli making machine basically works in following functions**
 
 1. Movement of container in X and Y axis.
