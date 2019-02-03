@@ -71,5 +71,5 @@ _**Functions(1.3)**_
 
 # Problem Definition(1.3)
 
- _The boy wants to participate in a Rangoli Drawing competition but he can not draw rangoli So we are going to make a Rangoli making machine which is user friendly so that even small children or illiterate people can be able to use this. This robot should not cost more than Rs.4000.It should be portable as well as stable.This robot should able store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer buzzing system._
+ _A boy wants to participate in a Rangoli Drawing competition but he can not draw rangoli So we are going to make a Rangoli making machine which is user friendly so that even small children or illiterate people can be able to use this. This robot should not cost more than Rs.4000 and weight must be less than 3 kg.It should be portable as well as stable.This robot should able store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer buzzing system._
  
