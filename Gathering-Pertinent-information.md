@@ -6,6 +6,7 @@ Although direct solutions are very few many indirect solutions are available whi
 
 ### 1) X-Y Plotters
 X- Y plotter is a two – axis machine which can produce accurate designs with a drawing tool such as pen.
+![X - Y Plotter](https://user-images.githubusercontent.com/46948118/52174487-6ac1d900-27ba-11e9-9851-3adadddeb37d.jpg)
 
 ### 2) Cycloid Drawing Machine
 It is another type of drawing machine created by joe freedman is a gear driven device used to produce wonder drawing but as the name suggest only cycloidal images can be created by using the machine.
