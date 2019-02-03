@@ -1,5 +1,18 @@
 # Rangoli Making Machine
- Rangoli is the Indian tradition and now a days the people are not having that much of time draw a Rangoli in front of their home and for that Rangoli making machine(bot) is the easiest solution. This Bot is cot efficient and portable and user friendly too.
+ A rangoli drawing machine is a machine which draws rangoli a traditional art form used for decoration in India which involves creating beautiful patterns using coarse rangoli powder. Colours are also used to make the patterns more attractive
+
+## Existing Solutions
+Although direct solutions are very few many indirect solutions are available which can be modified to arrive at the desired solution. Examples of such solutions are as follows:
+
+### 1) X-Y Plotters
+X- Y plotter is a two – axis machine which can produce accurate designs with a drawing tool such as pen.
+
+### 2) Cycloid Drawing Machine
+It is another type of drawing machine created by joe freedman is a gear driven device used to produce wonder drawing but as the name suggest only cycloidal images can be created by using the machine.
+
+### 3) Sand Printing Machine
+The mechanism used in sand printing machines is almost similar to normal paper printing machine. Sand printing machine creates impressions on flat layer of sand. An altered version of this machine can be used to create beautiful and wonderful rangoli patterns.
+
 
 **Rangoli making machine basically works in following functions**
 
