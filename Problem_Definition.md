@@ -27,9 +27,9 @@ Sl.No.|Objectives
 5.|Stability
 
 Objectives|User friendly|Affordable|Sensing property|Time|Stability
--|-|-|-|-
-User friendly|||
-Affordable|||
-Sensing property|||
-Time|||
-Stability|||
+-|-|-|-|-|-
+User friendly|***||||
+Affordable||***|||
+Sensing property|||***||
+Time||||***|
+Stability|||||***
