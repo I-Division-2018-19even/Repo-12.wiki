@@ -6,14 +6,18 @@ Although direct solutions are very few many indirect solutions are available whi
 
 ### 1) X-Y Plotters
 X- Y plotter is a two – axis machine which can produce accurate designs with a drawing tool such as pen.
+
 ![X - Y Plotter](https://user-images.githubusercontent.com/46948118/52174487-6ac1d900-27ba-11e9-9851-3adadddeb37d.jpg)
 
 ### 2) Cycloid Drawing Machine
 It is another type of drawing machine created by joe freedman is a gear driven device used to produce wonder drawing but as the name suggest only cycloidal images can be created by using the machine.
 
+![Cycloid Drawing Machine](https://user-images.githubusercontent.com/46948118/52174804-7a8fec00-27bf-11e9-830e-b37ed90e27a7.jpg)
+
 ### 3) Sand Printing Machine
 The mechanism used in sand printing machines is almost similar to normal paper printing machine. Sand printing machine creates impressions on flat layer of sand. An altered version of this machine can be used to create beautiful and wonderful rangoli patterns.
 
+![Sand Printer](https://user-images.githubusercontent.com/46948118/52174832-ed00cc00-27bf-11e9-93a8-1b6b98e03b22.jpg)
 
 **Rangoli making machine basically works in following functions**
 
