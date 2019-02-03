@@ -1,5 +1,8 @@
 # Problem Definition 
 **Need Statement: Rangoli Drawing Machine**
+Members: Deepak(929),Haritha (),Daya(),Chetan()
+Client: Raghu sir
+Costumer: Rangoli drawing maker.
 
 **1.Question asked to client/user for arriving at objectives,functions and constrains.**
 
@@ -18,6 +21,17 @@ Sr.No:-|Questions|Answer|Objective|Constrain|Function
 11.|How much ground clearance should be there between machine and ground?|Minimum of 2 inches of distance should be maintained from ground.|***
 12.|Who all are going to use this machine?|User friendly, even illiterate people can use.|***
 13.|How this machine should be handled?|Using Bluetooth, movement should be done|*** 
+
+# Requirement table:
+
+Sr. No.|Objectives from the Lit survey|Requirement
+-|-|-
+1.|Based on the cost of available machine in market|Cost should be maximum up to Rs.4000
+2.|based on the weight|4 kg
+3.|based on time requirement for one rangoli|It should take maximum 10 minutes to draw on rangoli.
+4.|Based on the size|2*2 feet.
+5.|Based on patterns|Minimum three patterns it should draw.
+
 
 _**From above chart the salient objectives of this machine are**_
 
@@ -71,5 +85,5 @@ _**Functions(1.3)**_
 
 # Problem Definition(1.3)
 
- _A boy wants to participate in a Rangoli Drawing competition but he can not draw rangoli So we are going to make a Rangoli making machine which is user friendly so that even small children or illiterate people can be able to use this. This robot should not cost more than Rs.4000 and weight must be less than 3 kg.It should be portable as well as stable.This robot should able store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer buzzing system._
+ _A boy wants to participate in a Rangoli Drawing competition but he can not draw rangoli So we are going to make a Rangoli drawing machine which is user friendly so that even small children or illiterate people can be able to use this. This robot should not cost more than Rs.4000 and weight must be less than 3 kg.Dimensions must be less than 2*2 feet.It should be portable as well as stable.This robot should able yo store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there.For one rangoli it should take maximum up to 10 minutes. Rangoli drawing bot should sense the obstacle present in the path and offer automatic buzzing system and this all system must be controlled by wireless device and powered by battery system._
  
