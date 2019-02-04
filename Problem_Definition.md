@@ -28,7 +28,7 @@ Sr. No.|Objectives from the Lit survey|Requirement
 -|-|-
 1.|Based on the cost of available machine in market|Cost should be maximum up to Rs.4000
 2.|based on the weight|4 kg
-3.|based on time requirement for one rangoli|It should take maximum 10 minutes to draw on rangoli.
+3.|based on time requirement for one rangoli|It should take maximum 10 minutes to draw one rangoli.
 4.|Based on the size|2*2 feet.
 5.|Based on patterns|Minimum three patterns it should draw.
 
