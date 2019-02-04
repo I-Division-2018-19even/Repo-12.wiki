@@ -1,4 +1,4 @@
-# Rangoli Making Machine
+# Rangoli Drawing Machine
  A rangoli drawing machine is a machine which draws rangoli a traditional art form used for decoration in India which involves creating beautiful patterns using coarse rangoli powder. Colours are also used to make the patterns more attractive
 
 ## Existing Solutions
