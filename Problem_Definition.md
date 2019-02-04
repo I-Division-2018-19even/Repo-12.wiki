@@ -71,7 +71,7 @@ _ The movement of robot should be properly. & The robot should be easily underst
 _**Constraints(1.2)**_
 1. The robot should not cost more than Rs. 4000.
 2. The robot should not be more than 2*2 feet.
-3. The cone should have the capacity to contain 3 k.g.
+3. The bot should not weigh more than 3 k.g.
 
 # Problem definition(1.2)
 
