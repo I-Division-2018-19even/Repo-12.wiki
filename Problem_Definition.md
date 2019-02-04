@@ -61,12 +61,12 @@ _**Ranking As per Priority**_
 As per opinion of client and survey The problem definition can be formulated as
 Objectives(1.1)
 1.The robot should be user friendly.
-2. Should be able to sense obstacle and stop .
+2. Should be able to sense obstacle.
 3. should be safe to use
 4. The robot should complete a pattern in 10 min.
  
 # Problem Definition 1.1
-_Design a rangoli drawing machine which is user friendly and safe to use. It should also sense obstacle and stop and complete a patter within 10 min.  
+_Design a rangoli drawing machine which is user friendly and safe to use. It should also sense obstacle and complete a pattern within 10 min.  
 
 _**Constraints(1.2)**_
 1. The robot should not cost more than Rs. 4000.
@@ -75,7 +75,7 @@ _**Constraints(1.2)**_
 
 # Problem definition(1.2)
 
-_ Design a rangoli drawing machine which is user friendly and safe to use. It should also sense obstacle and stop and complete a patter within 10 min. It should not cost more than Rs.4000 and the maximum size of the size should not exceed 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors of rangoli._
+_ Design a rangoli drawing machine which is user friendly and safe to use. It should also sense obstacle and stop and complete a pattern within 10 min. It should not cost more than Rs.4000 and the maximum size of the size should not exceed 2*2 feet and the drawing should be accurate . the container storing sand should have a capacity of storing at least 2 colors of rangoli._
 
 _**Functions(1.3)**_
 1. It should draw neat and clear Rangoli.
@@ -86,5 +86,5 @@ _**Functions(1.3)**_
 # Problem Definition(1.3)
 
  _A boy wants to participate in a Rangoli Drawing competition .So design a rangolidrawing machine which is user friendly so that even small children or illiterate people can be able to use this and should be safe to use. 
-It should also sense obstacle .complete a patter within 10 min.This robot should not cost more than Rs.4000 and weight must be less than 3 kg. Dimensions of pattern produced  must be less than 2*2 feet.It should be portable as well as stable.This robot should able to store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer automatic buzzing system and this all system must be controlled by wireless device and powered by battery system._
+It should also sense obstacle .complete a pattern within 10 min.This robot should not cost more than Rs.4000 and weight must be less than 3 kg. Dimensions of pattern produced  must be less than 2*2 feet.It should be portable as well as stable.This robot should able to store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer automatic buzzing system and this all system must be controlled by wireless device and powered by battery system._
  
