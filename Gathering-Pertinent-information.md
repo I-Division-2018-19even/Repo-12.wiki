@@ -1,3 +1,8 @@
+# Introction
+* **Need Statement:** Rangoli Drawing Machine
+* **Members:** Deepak Shinde(929),Haritha Bonda(939),Daya Mudakannavar(927),Chetan Sunkad(925)
+* **Client:** Prof. Raghuraja Adi
+
 # Rangoli Drawing Machine
  A rangoli drawing machine is a machine which draws rangoli a traditional art form used for decoration in India which involves creating beautiful patterns using coarse rangoli powder. Colours are also used to make the patterns more attractive
 
