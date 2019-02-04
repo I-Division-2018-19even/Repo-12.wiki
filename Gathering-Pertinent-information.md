@@ -15,32 +15,32 @@ They are some simple devices available in the market which are used to create ne
 
 ![Fig 1. Rangoli Pen](https://user-images.githubusercontent.com/46948118/52176324-2db80f80-27d7-11e9-81d5-e8a3c3dfb3db.jpg)
 
-Fig 1.Rangoli pen
+Fig 1.Rangoli pen[1]
 
 ![Fig 2.Rangoli Stencil](https://user-images.githubusercontent.com/46948118/52176359-9b643b80-27d7-11e9-868c-654ba245ca6a.jpeg)
 
-Fig 2.Rangoli Stencil
+Fig 2.Rangoli Stencil[2]
 
 ### 2) X-Y Plotters
 X-Y plotter is a two – axis machine which can produce accurate designs with a drawing tool such as pen.
 
 ![X - Y Plotter](https://user-images.githubusercontent.com/46948118/52174487-6ac1d900-27ba-11e9-9851-3adadddeb37d.jpg)
 
-Fig 3.X-Y plotter
+Fig 3.X-Y plotter[3]
 
 ### 3) Cycloid Drawing Machine
 It is another type of drawing machine created by joe freedman is a gear driven device used to produce wonder drawing but as the name suggest only cycloidal images can be created by using the machine.
 
 ![Cycloid Drawing Machine](https://user-images.githubusercontent.com/46948118/52174804-7a8fec00-27bf-11e9-830e-b37ed90e27a7.jpg)
 
-Fig 4.Cycloid drawing machine
+Fig 4.Cycloid drawing machine[4]
 
 ### 4) Sand Printing Machine
 The mechanism used in sand printing machines is almost similar to normal paper printing machine. Sand printing machine creates impressions on flat layer of sand. An altered version of this machine can be used to create beautiful and wonderful rangoli patterns.
 
 ![Sand Printer](https://user-images.githubusercontent.com/46948118/52174832-ed00cc00-27bf-11e9-93a8-1b6b98e03b22.jpg)
 
-Fig 5.Sand printing machine
+Fig 5.Sand printing machine[5]
 
 ## DIY PROJECTS:
 ### 1) Rangoli Drawing bot
@@ -49,7 +49,7 @@ http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
 
 ![](https://user-images.githubusercontent.com/46948118/52193383-f13af100-2874-11e9-8095-96e9df659564.PNG)
 
-Fig 6.Rangoli drawing machine
+Fig 6.Rangoli drawing machine[6]
 
 ### 2) x-y plotter
 An X–Y plotter is a plotter that operates in two axes of motion ("X" and "Y") in order to draw continuous vector graphics. The term was used to differentiate it from standard plotters which had control only of the "y" axis, the "x" axis being continuously fed to provide a plot of some variable with time.
@@ -62,7 +62,7 @@ https://www.instructables.com/id/4xiDraw/
 
 ![](https://user-images.githubusercontent.com/46948118/52193217-15e29900-2874-11e9-99c6-b40c69862e02.PNG)
 
-Fig 7.DIY X-Y plotter
+Fig 7.DIY X-Y plotter[7]
 
 ### 3) Vertical x-y plotter
 As the name suggests the feature that makes vertical x-y plotter different from normal x-y plotter is that it draws on vertical surfaces. And the mechanism is also a bit different from normal x-y plotter.
@@ -75,7 +75,7 @@ https://www.hackster.io/fredrikstridsman/stringent-the-15-wall-plotter-d965ca
 
 ![](https://user-images.githubusercontent.com/46948118/52193244-3b6fa280-2874-11e9-8943-00acdea8e555.PNG)
 
-Fig 8.DIY Vertical X-Y plotter
+Fig 8.DIY Vertical X-Y plotter[8]
 
  ### 4) Cycloid Drawing Machine
 This gear driven machine can be rearranged in many ways and can produce some complex artwork. Just by interchanging the gears of various sizes and adjusting the fulcrum produces some amazing designs
@@ -88,7 +88,7 @@ https://www.youtube.com/watch?v=290ZUcDtaFE
 
 ![](https://user-images.githubusercontent.com/46948118/52193269-6954e700-2874-11e9-8489-2619bd81d3c1.PNG)
 
-Fig 9.DIY Cycloid drawing machine
+Fig 9.DIY Cycloid drawing machine[9]
 
 ### 5)	Drawing machine
 
@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=qOcFgiuLx3k
 
 ![](https://user-images.githubusercontent.com/46948118/52193298-91dce100-2874-11e9-8e79-63a14c9b2665.PNG)
 
-Fig 10.DIY Drawing machine
+Fig 10.DIY Drawing machine[10]
 
 ## Functioning of the machine
 1. Movement of container in X and Y axis.
@@ -109,12 +109,12 @@ Fig 10.DIY Drawing machine
    and Y axis.
 4. Opening and closing flap in mechanism flap is attached to the servo motor and when servo motor rotates,then flap will be 
    opened and closed.
- 
-_**Working of sand art project**_
 
 https://youtu.be/eudffGy1EMk
 
 ![rangoli making](https://user-images.githubusercontent.com/46932508/51797419-477eb300-2229-11e9-9bf6-bf46712da6f7.png)
+
+Fig 11.Working of a rangoli drawing machine[11]
 
  ## Components and sub-components used:
 
@@ -156,4 +156,28 @@ instructables.com
 youtube.com
 
 hackster.io
+
+[1]- https://www.indiamart.com/proddetail/ratna-rangoli-pen-13840607233.html
+
+[2]- https://www.indiamart.com/proddetail/4-inch-rangoli-stencil-15743824712.html
+
+[3]- https://www.thingbits.net/products/axidraw-v3-personal-writing-drawing-robot?utm_source=google&utm_medium=cpc&gclid=CjwKCAiA4t_iBRApEiwAn-vt-9lHjk-bRiqQRITearPJlB6rxpdun3hXnbbT7hpnXSKy5d5zzYWDoBoCbyAQAvD_BwE
+
+[4]- https://www.amazon.com/Cycloid-Drawing-Machine-dimension-Spirograph/dp/B07C7VCNCG
+
+[5]- https://architizer-prod.imgix.net/media/1402320259769_MG_7644.jpg?fit=crop&w=625&q=60&auto=format,compress&cs=strip
+
+[6]-Rangavalli , http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+
+[7]-4xi Draw , https://www.instructables.com/id/4xiDraw/
+
+[8]- SIMPLEST Arduino Vertical Plotter , https://www.instructables.com/id/SIMPLEST-Arduino-Vertical-Plotter/
+
+[9]- Build a Geometric Drawing Machine - Tinker Crate , https://www.youtube.com/watch?v=xp7MkqE4xIw 
+
+[10] DIY Arduino CNC Drawing Machine , https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/ 
+
+[11]- Rangoli Machine | X Y plotter | Draw Rangoli by Machine | , https://www.youtube.com/watch?v=eudffGy1EMk&feature=youtu.be 
+
+
 
