@@ -68,7 +68,8 @@ As per opinion of client and survey The problem definition can be formulated as
 1.The robot should be user friendly.
 2.Should be able to sense obstacle.
 3.should be safe to use.
-4.It should sense the obstacles present in its path.
+4.It should be affordable.
+5.Rangoli should accurate.
   
 # Problem Definition 1.1
  _Design a rangoli drawing machine which is user friendly and safe to use. It should also sense obstacle and complete a pattern within 10 min.  
