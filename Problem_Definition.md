@@ -60,6 +60,7 @@ _**Ranking As per Priority**_
 
 As per opinion of client and survey The problem definition can be formulated as
 Objectives(1.1)
+
 1.The robot should be user friendly.
 2. Should be able to sense obstacle.
 3. should be safe to use
