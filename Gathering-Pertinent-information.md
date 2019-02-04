@@ -125,28 +125,28 @@ Sl. No.|components or parts used|Mechanism/working principle
 3.|Bluetooth|It helps for communication.
 4.|Arduino mega|It helps for the storing of the commands/data for execution.
 
-Material Required|Image
--|- 
+Material Required|Image|Workin
+-|-|-
 Bluetooth|![bluetooth](https://user-images.githubusercontent.com/46948118/52104703-d87ed100-2611-11e9-98de-23c411fd6b61.png)|Transfer Files Wirelessly Between Mobile Devices and Computers. You can pair a smartphone or tablet and a laptop or Bluetooth-enabled PC together and use Bluetooth to wirelessly send files back and forth. If you don't have your USB cable with you or you just like to use wireless file transfers, this can be useful.
 DC motor|![dc motor](https://user-images.githubusercontent.com/46948118/52104704-d9176780-2611-11e9-8c92-e95cad7714e2.png)|A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. ... A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings.
 L298Driver|![l298 driver](https://user-images.githubusercontent.com/46948118/52104705-d9176780-2611-11e9-9868-3d20d65ae0e6.png)|The L298N is a dual H-Bridge motor driver which allows speed and direction control of two DC motors at the same time. The module can drive DC motors that have voltages between 5 and 35V, with a peak current up to 2A.
 Pulley|![pulleys](https://user-images.githubusercontent.com/46948118/52104706-d9176780-2611-11e9-9064-00f29f138612.png)
 Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52104707-d9affe00-2611-11e9-8231-acb7ffd12883.png)
 Wires|![wires](https://user-images.githubusercontent.com/46948118/52104708-d9affe00-2611-11e9-8800-de596d1a384c.png)
-Servo motor|![sg90 servo](https://user-images.githubusercontent.com/46948118/52105513-0285c280-2615-11e9-8de5-39078ac5af64.jpg)
+Servo motor|![sg90 servo](https://user-images.githubusercontent.com/46948118/52105513-0285c280-2615-11e9-8de5-39078ac5af64.jpg)|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. ... Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 Stepper motor|![stepper motor driver](https://user-images.githubusercontent.com/46948118/52105515-031e5900-2615-11e9-86d9-38104bc4981b.jpg)
-Wire stripper|![stripper](https://user-images.githubusercontent.com/46948118/52105520-031e5900-2615-11e9-864b-0723577135f4.jpg)
-2 Channel Relay|![2 channel relay](https://user-images.githubusercontent.com/46948118/52105522-03b6ef80-2615-11e9-92f7-a24e8c11817c.jpg)
+Wire stripper|![stripper](https://user-images.githubusercontent.com/46948118/52105520-031e5900-2615-11e9-864b-0723577135f4.jpg)|To cut the wires
+2 Channel Relay|![2 channel relay](https://user-images.githubusercontent.com/46948118/52105522-03b6ef80-2615-11e9-92f7-a24e8c11817c.jpg)|This is a 5V, 10A 2-Channel Relay interface board. It can be used to control various appliances, and other equipments with large current. ... It has a 1x4 (2.54mm pitch) pin header for connecting power (5V and 0V), and for controlling the 2 relays.
  channel relay|![7805 ic](https://user-images.githubusercontent.com/46948118/52105524-03b6ef80-2615-11e9-9251-d59169626755.jpg)
-Adapter|![adapter](https://user-images.githubusercontent.com/46948118/52105525-044f8600-2615-11e9-81d7-a5496edfb35d.jpg)
-Breadboard|![breadboard](https://user-images.githubusercontent.com/46948118/52105526-044f8600-2615-11e9-86be-ac55a3f26a4b.jpg)
-IR sensor|![ir sensor](https://user-images.githubusercontent.com/46948118/52105527-04e81c80-2615-11e9-9b76-a9d3ce099f24.jpg)
-Jumper wire|![jumper wire](https://user-images.githubusercontent.com/46948118/52105528-04e81c80-2615-11e9-86ab-8069c7e18520.jpg)
+Adapter|![adapter](https://user-images.githubusercontent.com/46948118/52105525-044f8600-2615-11e9-81d7-a5496edfb35d.jpg)|An AC adapter, AC/DC adapter, or AC/DC converter is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter.
+Breadboard|![breadboard](https://user-images.githubusercontent.com/46948118/52105526-044f8600-2615-11e9-86be-ac55a3f26a4b.jpg)|A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+IR sensor|![ir sensor](https://user-images.githubusercontent.com/46948118/52105527-04e81c80-2615-11e9-9b76-a9d3ce099f24.jpg)|An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
+Jumper wire|![jumper wire](https://user-images.githubusercontent.com/46948118/52105528-04e81c80-2615-11e9-86ab-8069c7e18520.jpg)|umper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
 1298 Driver|![l298 driver](https://user-images.githubusercontent.com/46948118/52105529-0580b300-2615-11e9-8487-d847a9ad2462.png)
-LED assorted|![led assorted](https://user-images.githubusercontent.com/46948118/52105530-0580b300-2615-11e9-8797-87a6373dd3e4.jpg)
-Potentiometer 10k|![potentiometer](https://user-images.githubusercontent.com/46948118/52105531-06194980-2615-11e9-88bb-ed577fe5955f.jpg)
-Resistor|![resistor](https://user-images.githubusercontent.com/46948118/52105532-06194980-2615-11e9-9654-7b3b626604de.jpg)
-Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52105533-06b1e000-2615-11e9-8840-8e89af2ccbd5.png)
+LED assorted|![led assorted](https://user-images.githubusercontent.com/46948118/52105530-0580b300-2615-11e9-8797-87a6373dd3e4.jpg)|An LED light bulb is a solid-state lighting (SSL) device that fits in standard screw-in connections but uses LEDs (light-emitting diodes) to produce light. ... They use about 8-11 watts of power to replace a 60-watt incandescent with at least 806 lumen and 9.5 watts for a 75-watt equivalent.
+Potentiometer 10k|![potentiometer](https://user-images.githubusercontent.com/46948118/52105531-06194980-2615-11e9-88bb-ed577fe5955f.jpg)| If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat. The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential (voltage); the component is an implementation of the same principle, hence its name.
+Resistor|![resistor](https://user-images.githubusercontent.com/46948118/52105532-06194980-2615-11e9-9654-7b3b626604de.jpg)|A resistor is an electrical component that limits or regulates the flow of electrical current in an electronic circuit. Resistors can also be used to provide a specific voltage for an active device such as a transistor.
+Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52105533-06b1e000-2615-11e9-8840-8e89af2ccbd5.png)|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. ... Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 
 ## Source of information
 fabacademy.com
