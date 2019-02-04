@@ -1,4 +1,4 @@
-# Introduction
+## # Introduction
 * **Need Statement:** Rangoli Drawing Machine
 * **Members:** Deepak Shinde(929),Haritha Bonda(939),Daya Mudakannavar(927),Chetan Sunkad(925)
 * **Client:** Prof. Raghuraja Adi
@@ -147,3 +147,10 @@ LED assorted|![led assorted](https://user-images.githubusercontent.com/46948118/
 Potentiometer 10k|![potentiometer](https://user-images.githubusercontent.com/46948118/52105531-06194980-2615-11e9-88bb-ed577fe5955f.jpg)
 Resistor|![resistor](https://user-images.githubusercontent.com/46948118/52105532-06194980-2615-11e9-9654-7b3b626604de.jpg)
 Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52105533-06b1e000-2615-11e9-8840-8e89af2ccbd5.png)
+
+## Source of information
+www.fabacademy.com
+www.instructables.com
+www.youtube.com
+www.hackster.io
+
