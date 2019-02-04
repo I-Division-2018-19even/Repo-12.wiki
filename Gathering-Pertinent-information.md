@@ -43,7 +43,7 @@ The mechanism used in sand printing machines is almost similar to normal paper p
 Fig 5.Sand printing machine
 
 ## DIY PROJECTS:
-### 1) Rangoli Drawig bot
+### 1) Rangoli Drawing bot
 
 http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
 
