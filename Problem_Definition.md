@@ -2,8 +2,7 @@
 
 * **Need Statement:** Rangoli Drawing Machine
 * **Members:** Deepak Shinde(929),Haritha Bonda(939),Daya Mudakannavar(927),Chetan Sunkad(925)
-* **Client:** Raghu sir
-
+* **Client:** Prof. Raghuraja Adi
 
 **1.Question asked to client/user for arriving at objectives,functions and constrains.**
 
