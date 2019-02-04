@@ -4,7 +4,7 @@
 * **Client:** Prof. Raghuraja Adi
 
 # Rangoli Drawing Machine
- A rangoli drawing machine is a machine which draws rangoli a traditional art form used for decoration in India which involves creating beautiful patterns using coarse rangoli powder. Colours are also used to make the patterns more attractive
+ A rangoli drawing machine is a machine which draws rangoli, a traditional art form used for decoration in India which involves creating beautiful patterns using coarse rangoli powder. Colours are also used to make the patterns more attractive
 
 ## Existing Solutions
 Although direct solutions are very few ,many indirect solutions are available which can be modified to arrive at the desired solution. Examples of such solutions are as follows:
