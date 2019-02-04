@@ -1,4 +1,4 @@
-# Introction
+# Introduction
 * **Need Statement:** Rangoli Drawing Machine
 * **Members:** Deepak Shinde(929),Haritha Bonda(939),Daya Mudakannavar(927),Chetan Sunkad(925)
 * **Client:** Prof. Raghuraja Adi
