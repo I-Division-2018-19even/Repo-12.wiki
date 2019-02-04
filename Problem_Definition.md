@@ -43,27 +43,27 @@ Sr.No.|Objectives
 4.|time
 5.|Stability
 
-Objectives|User friendly|Affordable|safety|Time Reducing|Stability|Total
+Objectives|User friendly|Affordable|safety|Time|Stability|Total
 -|-|-|-|-|-|-
 User friendly|***|1|1|1|1|4
 Affordable|0|***|0|1|1|2
 Safety|0|1|***|1|1|3
-Time Reducing|0|0|0|***|1|1
+Time|0|0|0|***|1|1
 Stability|0|0|0|0|***|0
 
 _**Ranking As per Priority**_
 1. User friendly
 2. Safety
 3. Affordable
-4. time reducing
+4. time
 5. Stability 
 
 As per opinion of client and survey The problem definition can be formulated as
 Objectives(1.1)
-1.The robot should be quick
-2. Movement should be properly
-3. The robot should be easily understandable by the operator
-4. The robot should be able to draw many designs
+1.The robot should be able to draw more than 3 patterns.
+2. Should be able to sense obstacle and stop .
+3. The robot should be user friendly.
+4. The robot should complete a pattern in 10 min.
  
 # Problem Definition 1.1
 _ The movement of robot should be properly. & The robot should be easily understandable by the operator, here the robot should be able to do many different patterns and designs._
