@@ -127,9 +127,9 @@ Sl. No.|components or parts used|Mechanism/working principle
 
 Material Required|Image
 -|- 
-Bluetooth|![bluetooth](https://user-images.githubusercontent.com/46948118/52104703-d87ed100-2611-11e9-98de-23c411fd6b61.png)
-DC motor|![dc motor](https://user-images.githubusercontent.com/46948118/52104704-d9176780-2611-11e9-8c92-e95cad7714e2.png)
-L298Driver|![l298 driver](https://user-images.githubusercontent.com/46948118/52104705-d9176780-2611-11e9-9868-3d20d65ae0e6.png)
+Bluetooth|![bluetooth](https://user-images.githubusercontent.com/46948118/52104703-d87ed100-2611-11e9-98de-23c411fd6b61.png)|Transfer Files Wirelessly Between Mobile Devices and Computers. You can pair a smartphone or tablet and a laptop or Bluetooth-enabled PC together and use Bluetooth to wirelessly send files back and forth. If you don't have your USB cable with you or you just like to use wireless file transfers, this can be useful.
+DC motor|![dc motor](https://user-images.githubusercontent.com/46948118/52104704-d9176780-2611-11e9-8c92-e95cad7714e2.png)|A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. ... A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings.
+L298Driver|![l298 driver](https://user-images.githubusercontent.com/46948118/52104705-d9176780-2611-11e9-9868-3d20d65ae0e6.png)|The L298N is a dual H-Bridge motor driver which allows speed and direction control of two DC motors at the same time. The module can drive DC motors that have voltages between 5 and 35V, with a peak current up to 2A.
 Pulley|![pulleys](https://user-images.githubusercontent.com/46948118/52104706-d9176780-2611-11e9-9064-00f29f138612.png)
 Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52104707-d9affe00-2611-11e9-8231-acb7ffd12883.png)
 Wires|![wires](https://user-images.githubusercontent.com/46948118/52104708-d9affe00-2611-11e9-8800-de596d1a384c.png)
