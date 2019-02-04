@@ -81,8 +81,9 @@ _ Design a rangoli drawing machine which is user friendly and safe to use. It sh
 _**Functions(1.3)**_
 1. It should draw neat and clear Rangoli.
 2. Minimum three patterns it should draw.
-3. The robot should be automated by wireless device
-4. Flow of sand should be automatic.
+3. It should have storing capacity of at least 2 colors of rangoli.
+4. The robot should be automated by wireless device
+5. Flow of sand should be automatic.
 
 # Problem Definition(1.3)
 
