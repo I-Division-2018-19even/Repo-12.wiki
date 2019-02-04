@@ -3,7 +3,6 @@
 * **Need Statement:** Rangoli Drawing Machine
 * **Members:** Deepak(929),Haritha (),Daya Mudakannavar(927),Chetan Sunkad(925)
 * **Client:** Raghu sir
-* **Costumer:** Rangoli drawing maker.
 
 
 **1.Question asked to client/user for arriving at objectives,functions and constrains.**
