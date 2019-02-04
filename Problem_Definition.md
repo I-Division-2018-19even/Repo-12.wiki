@@ -83,9 +83,8 @@ _**Constraints(1.2)**_
 
 _**Functions(1.3)**_
 1. It should draw neat and clear Rangoli.
-
-3. It should have storing capacity of at least 2 colors of rangoli.
-4. The robot should be automated by wireless device
+2. It should have storing capacity of at least 2 colors of rangoli.
+3. The robot should be automated by wireless device
 
 # Problem Definition(1.3)
 
