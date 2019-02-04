@@ -20,7 +20,6 @@ Sr.No:-|Questions|Answer|Category
 10.|How much ground clearance should be there between machine and ground?|Minimum of 2 inches of distance should be maintained from ground.|Constrain
 11.|Who all are going to use this machine?|User friendly, even illiterate people can use.|Objective
 12.|How this machine should be handled?|Using wireless device|Function
-13.|
 
 # Requirement table:
 
@@ -52,7 +51,6 @@ Accuracy|0|1|1|***|1|3
 Affordable|0|0|0|1|***|1
 
 _**Ranking As per Priority**_
-
 1.User Friendly
 2.Accuracy
 3.Multi color
@@ -61,12 +59,12 @@ _**Ranking As per Priority**_
 
 As per opinion of client and survey The problem definition can be formulated as
  
-_Objectives(1.1)_
+**_Objectives(1.1)_**
 
 1.The robot should be user friendly.
 2.Should be able to sense obstacle.
 3.should be safe to use.
-4.The robot should complete a pattern in 10 min.
+4.It should sense the obstacles present in its path.
   
 # Problem Definition 1.1
  _Design a rangoli drawing machine which is user friendly and safe to use. It should also sense obstacle and complete a pattern within 10 min.  
