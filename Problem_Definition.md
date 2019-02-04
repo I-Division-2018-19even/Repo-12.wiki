@@ -1,7 +1,7 @@
 # Problem Definition 
 
 * **Need Statement:** Rangoli Drawing Machine
-* **Members:** Deepak(929),Haritha (),Daya Mudakannavar(927),Chetan Sunkad(925)
+* **Members:** Deepak Shinde(929),Haritha Bonda(939),Daya Mudakannavar(927),Chetan Sunkad(925)
 * **Client:** Raghu sir
 
 
