@@ -77,8 +77,7 @@ https://www.youtube.com/watch?v=q9-Cso7K0Co
 
 https://www.youtube.com/watch?v=qOcFgiuLx3k
 
-**Rangoli making machine basically works in following functions**
-
+## Functioning of the machine
 1. Movement of container in X and Y axis.
 2. Opening and closing of flap.
 3. Movement of container can be done by two DC motors, and DC motors rotates the pulleys due to which movement is done in X 
@@ -92,8 +91,7 @@ https://youtu.be/eudffGy1EMk
 
 ![rangoli making](https://user-images.githubusercontent.com/46932508/51797419-477eb300-2229-11e9-9bf6-bf46712da6f7.png)
 
- 
-**Parts being used in this machine**
+ ## Components and sub-components used:
 
 Sl. No.|components or parts used|Mechanism/working principle
 -|-|-
