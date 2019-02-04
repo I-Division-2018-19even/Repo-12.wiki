@@ -42,6 +42,10 @@ Fig 5.Sand printing machine
 
 http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
 
+![](https://user-images.githubusercontent.com/46948118/52193383-f13af100-2874-11e9-8095-96e9df659564.PNG)
+
+Fig 6.Rangoli drawing machine
+
 ### 2) x-y plotter
 An X–Y plotter is a plotter that operates in two axes of motion ("X" and "Y") in order to draw continuous vector graphics. The term was used to differentiate it from standard plotters which had control only of the "y" axis, the "x" axis being continuously fed to provide a plot of some variable with time.
 
@@ -50,6 +54,10 @@ https://www.instructables.com/id/X-Y-Plotter/
 https://www.instructables.com/id/How-to-make-a-XY-plotter-with-Makeblock/
 
 https://www.instructables.com/id/4xiDraw/
+
+![](https://user-images.githubusercontent.com/46948118/52193217-15e29900-2874-11e9-99c6-b40c69862e02.PNG)
+
+Fig 7.DIY X-Y plotter
 
 ### 3) Vertical x-y plotter
 As the name suggests the feature that makes vertical x-y plotter different from normal x-y plotter is that it draws on vertical surfaces. And the mechanism is also a bit different from normal x-y plotter.
@@ -60,6 +68,10 @@ https://www.instructables.com/id/SIMPLEST-Arduino-Vertical-Plotter/
 
 https://www.hackster.io/fredrikstridsman/stringent-the-15-wall-plotter-d965ca
 
+![](https://user-images.githubusercontent.com/46948118/52193244-3b6fa280-2874-11e9-8943-00acdea8e555.PNG)
+
+Fig 8.DIY Vertical X-Y plotter
+
  ### 4) Cycloid Drawing Machine
 This gear driven machine can be rearranged in many ways and can produce some complex artwork. Just by interchanging the gears of various sizes and adjusting the fulcrum produces some amazing designs
 
@@ -69,6 +81,10 @@ https://www.youtube.com/watch?v=1DCZA3yDzxo&t=3s
 
 https://www.youtube.com/watch?v=290ZUcDtaFE
 
+![](https://user-images.githubusercontent.com/46948118/52193269-6954e700-2874-11e9-8489-2619bd81d3c1.PNG)
+
+Fig 9.DIY Cycloid drawing machine
+
 ### 5)	Drawing machine
 
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
@@ -76,6 +92,10 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 https://www.youtube.com/watch?v=q9-Cso7K0Co
 
 https://www.youtube.com/watch?v=qOcFgiuLx3k
+
+![](https://user-images.githubusercontent.com/46948118/52193298-91dce100-2874-11e9-8e79-63a14c9b2665.PNG)
+
+Fig 10.DIY Drawing machine
 
 ## Functioning of the machine
 1. Movement of container in X and Y axis.
