@@ -102,7 +102,7 @@ https://www.youtube.com/watch?v=qOcFgiuLx3k
 
 Fig 10.DIY Drawing machine[10]
 
-## Functioning of the machine
+## Functioning of the rangoli drawing machine based on x-y plotter
 1. Movement of container in X and Y axis.
 2. Opening and closing of flap.
 3. Movement of container can be done by two DC motors, and DC motors rotates the pulleys due to which movement is done in X 
@@ -148,7 +148,7 @@ Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52
 Arduino Mega|![arduino](https://user-images.githubusercontent.com/46932508/52198886-5b11c580-288a-11e9-9a3b-676dfb9bc8da.jpg)|The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 7805 IC|![ic](https://user-images.githubusercontent.com/46932508/52199820-2ce1b500-288d-11e9-9add-79d1ce4d717f.jpg)|A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides.
 
-## Major Source of information
+## Major Sources of information
 fabacademy.com
 
 instructables.com
@@ -156,6 +156,8 @@ instructables.com
 youtube.com
 
 hackster.io
+
+## Other Sources of Information
 
 [1]- https://www.indiamart.com/proddetail/ratna-rangoli-pen-13840607233.html
 
