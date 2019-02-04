@@ -149,8 +149,8 @@ Resistor|![resistor](https://user-images.githubusercontent.com/46948118/52105532
 Servo motor|![servo motor](https://user-images.githubusercontent.com/46948118/52105533-06b1e000-2615-11e9-8840-8e89af2ccbd5.png)
 
 ## Source of information
-www.fabacademy.com
-www.instructables.com
-www.youtube.com
-www.hackster.io
+fabacademy.com
+instructables.com
+youtube.com
+hackster.io
 
