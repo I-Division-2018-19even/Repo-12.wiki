@@ -1,4 +1,6 @@
-# Conceptual Designs
+# Problem definition
+
+ A boy wants to participate in a Rangoli Drawing competition .So we are going to design a rangoli drawing machine which is user friendly so that even small children or illiterate people can be able to use this and should be safe to use.It should also sense obstacle.This robot should not cost more than Rs.4000 and weight must be less than 3 kg. Dimensions of pattern produced must be less than 2*2 feet.It should be portable as well as stable.This robot should able to store minimum two colors of rangoli and it should draw three different patterns in which at least one straight line and curved line must be there. Rangoli drawing bot should sense the obstacle present in the path and offer automatic buzzing system and this all system must be controlled by wireless device and powered by battery system.
 
 ## Black box
 
