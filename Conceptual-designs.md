@@ -29,8 +29,11 @@
 Sr. No.|User interaction|System behavior
 -|-|-
 1.|Switch on/off|It allows to take the power.
-2.|Addition of Rangoli|It will store the Rangoli and allow when it is required.
+2.|Addition of Rangoli|It will store the Rangoli and allow to drop when it is required.
 3.|Choosing the color|Entering selected color
+4.|Choosing pattern|Drawing chosen pattern
+5.|Reloading(If necessary)|Store a Rangoli
+
 
 
 # Glass box
