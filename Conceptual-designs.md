@@ -10,6 +10,7 @@
 3. Dropping of Rangoli 
 4. Sensing obstacle
 5. Indication after completion or finding obstacle.
+6. Indication of empty storage.
 
 ## Glass box
 
