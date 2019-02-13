@@ -15,6 +15,12 @@
 
 ![](https://user-images.githubusercontent.com/46948118/52681875-85871100-2f63-11e9-8b38-82a200b6ff1a.PNG)
 
+
+## Morphologocal chart
+
+![capture](https://user-images.githubusercontent.com/46932508/52683129-e4e72000-2f67-11e9-96b9-cdc91793ab71.PNG)
+
+
 ## Conceptual designs
 
 ### Design 1
@@ -23,6 +29,14 @@
 
 ### Design 2
 
-## Morphologocal chart
+![](https://user-images.githubusercontent.com/46948071/52683375-a0a84f80-2f68-11e9-87b8-c700f9eb12da.jpg)
 
-![capture](https://user-images.githubusercontent.com/46932508/52683129-e4e72000-2f67-11e9-96b9-cdc91793ab71.PNG)
+### Design 3
+
+![](https://user-images.githubusercontent.com/46948071/52683421-c0d80e80-2f68-11e9-8591-c8b9a198c60d.jpg)
+
+### Design 4
+
+![](https://user-images.githubusercontent.com/46948071/52683468-e5cc8180-2f68-11e9-92be-dd622d80092a.jpg)
+
+
