@@ -4,6 +4,13 @@
 
 ![](https://user-images.githubusercontent.com/46948118/52681842-65efe880-2f63-11e9-8e9e-028d0c6dd526.PNG)
 
+## Main functions
+1. Storing of Rangoli.
+2. Movement in X and Y coordinate.
+3. Dropping of Rangoli 
+4. Sensing obstacle
+5. Indication after completion or finding obstacle.
+
 ## Glass box
 
 ![](https://user-images.githubusercontent.com/46948118/52681875-85871100-2f63-11e9-8b38-82a200b6ff1a.PNG)
