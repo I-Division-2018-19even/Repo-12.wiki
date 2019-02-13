@@ -13,10 +13,20 @@
 4. Sensing obstacle
 5. Indication after completion or finding obstacle.
 6. Indication of empty storage.
+7. Belt mechanism in X coordinate.
+8. Belt mechanism in Y coordinate.
+9. Energy supply to machine.
+10. Fixing of all material in system.
+11. Coding for different patterns of Rangoli.
+12. Stability of machine.
+13. Input signal.
+14. Opening of funnel for selected color.
+15. Automatic or Semiautomatic.
+
 
 # User interaction
 
-Sr. No.|User interaction|System behaviour
+Sr. No.|User interaction|System behavior
 -|-|-
 1.|Switch on/off|It allows to take the power.
 2.|Addition of Rangoli|It will store the Rangoli and allow when it is required.
