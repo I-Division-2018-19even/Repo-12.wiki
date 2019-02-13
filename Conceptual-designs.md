@@ -12,6 +12,15 @@
 5. Indication after completion or finding obstacle.
 6. Indication of empty storage.
 
+## User interaction
+
+Sr. No.|User interaction|System behaviour
+-|-|-
+1.|Switch on/off|It allows to take the power.
+2.|Addition of Rangoli|It will store the Rangoli and allow when it is required.
+3.|Choosing the color|Entering selected color
+
+
 ## Glass box
 
 ![](https://user-images.githubusercontent.com/46948118/52681875-85871100-2f63-11e9-8b38-82a200b6ff1a.PNG)
