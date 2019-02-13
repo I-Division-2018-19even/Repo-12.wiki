@@ -17,3 +17,5 @@
 ### Design 2
 
 ## Morphologocal chart
+
+![capture](https://user-images.githubusercontent.com/46932508/52683129-e4e72000-2f67-11e9-96b9-cdc91793ab71.PNG)
