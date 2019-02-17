@@ -33,7 +33,7 @@ Portable|2|+|0|+|
 Total||18|14|22|0
 
 # Selected Design
-
+![design 3](https://user-images.githubusercontent.com/46932508/52909279-53034e00-32ac-11e9-8d8e-89fad93dcd33.JPG)
 
 ## Sub system Identfied
 1. Input And Memory Unit
@@ -46,10 +46,10 @@ Subsystem 1
 -
 Interactions|Sub System 2|Sub System 3|Sub System 4
 -|-|-|-
-Energy interaction|
-Data interaction|
-Material interaction|
-Spacial interaction|
+Energy interaction|1|1|1
+Data interaction|1|1|0
+Material interaction|0|0|0
+Spacial interaction|0|0|0
 
 **Explanation:**
 
@@ -57,10 +57,10 @@ Subsystem 2
 -
 Interactions|Sub System 1|Sub System 3|Sub System 4
 -|-|-|-
-Energy interaction|
-Data interaction|
-Material interaction|
-Spacial interaction|
+Energy interaction|0|0|0
+Data interaction|0|0|0
+Material interaction|0|0|0
+Spacial interaction|0|0|0
 
 **Explanation:**
 
@@ -68,10 +68,10 @@ Subsystem 3
 -
 Interactions|Sub System 1|Sub System 2|Sub System 4
 -|-|-|-
-Energy interaction|
-Data interaction|
-Material interaction|
-Spacial interaction|
+Energy interaction|0|0|0
+Data interaction|0|1|0
+Material interaction|0|0|0
+Spacial interaction|0|0|0
 
 **Explanation:**
 
@@ -79,9 +79,9 @@ Subsystem 4
 -
 Interactions|Sub System 1|Sub System 2|Sub System 3
 -|-|-|-
-Energy interaction|
-Data interaction|
-Material interaction|
-Spacial interaction|
+Energy interaction|0|1|0
+Data interaction|1|1|1
+Material interaction|0|0|0
+Spacial interaction|0|0|0
 
 **Explanation:**
