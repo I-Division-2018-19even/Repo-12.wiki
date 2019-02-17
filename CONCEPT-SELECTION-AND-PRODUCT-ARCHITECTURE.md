@@ -32,6 +32,9 @@ Portable|2|+|0|+|
 -Score||4|5|12|0
 Total||18|14|22|0
 
+# Selected Design
+
+
 ## Sub system Identfied
 1. Input And Memory Unit
 2. Indication Unit
