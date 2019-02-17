@@ -48,17 +48,7 @@ Sr. No.|User interaction|System behavior
 
 # Conceptual designs
 
-### Design 1
 
-![](https://user-images.githubusercontent.com/46948118/52682822-cfbdc180-2f66-11e9-8c3c-3b8e4e88aede.jpg)
-
-### Design 2
-
-![](https://user-images.githubusercontent.com/46948071/52683375-a0a84f80-2f68-11e9-87b8-c700f9eb12da.jpg)
-
-### Design 3
-
-![](https://user-images.githubusercontent.com/46948071/52683421-c0d80e80-2f68-11e9-8591-c8b9a198c60d.jpg)
 
 ### Design 4
 
