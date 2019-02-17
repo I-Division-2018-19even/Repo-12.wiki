@@ -22,3 +22,48 @@ Portable|2|+|0|+|
 +Score||22|19|34|0
 -Score||4|5|12|0
 Total||18|14|22|0
+
+## Justification
+Subsystem 1
+-
+Interactions|Sub System 2|Sub System 3|Sub System 4
+-|-|-|-
+Energy interaction|
+Data interaction|
+Material interaction|
+Spacial interaction|
+
+**Explanation:**
+
+Subsystem 2
+-
+Interactions|Sub System 1|Sub System 3|Sub System 4
+-|-|-|-
+Energy interaction|
+Data interaction|
+Material interaction|
+Spacial interaction|
+
+**Explanation:**
+
+Subsystem 3
+-
+Interactions|Sub System 1|Sub System 2|Sub System 4
+-|-|-|-
+Energy interaction|
+Data interaction|
+Material interaction|
+Spacial interaction|
+
+**Explanation:**
+
+Subsystem 4
+-
+Interactions|Sub System 1|Sub System 2|Sub System 3
+-|-|-|-
+Energy interaction|
+Data interaction|
+Material interaction|
+Spacial interaction|
+
+**Explanation:**
