@@ -1,4 +1,13 @@
 # Product Architecture
+
+## Objective observed
+1. User friendly
+2. Affordable
+3. Sensing Property
+4. Accuracy
+5. Efficiency
+6. Portable
+
 ## Weights assigned to prioritized
 
 Sr. No|Objective|Weights
@@ -22,6 +31,12 @@ Portable|2|+|0|+|
 +Score||22|19|34|0
 -Score||4|5|12|0
 Total||18|14|22|0
+
+## Sub system Identfied
+1. Input And Memory Unit
+2. Indication Unit
+3. Storage and Disposal unit
+4. Sensing Module
 
 ## Justification
 Subsystem 1
