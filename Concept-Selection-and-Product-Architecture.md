@@ -39,8 +39,8 @@ Total||20|14|22|0
 Objective|score given|Justification
 |-|-|-|
 User friendly|+9|
-affordable|0|
-Sensing ability|+5|
+affordable|+7|
+Sensing ability|0|
 accuracy|-4|
 Efficiency|+6|
 Portable|+2|
