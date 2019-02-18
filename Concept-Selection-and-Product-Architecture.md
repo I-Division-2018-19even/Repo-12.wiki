@@ -40,7 +40,7 @@ Objective|score given|Justification
 |-|-|-|
 User friendly|+9|It can be handled more easily as compare to 4th design. 
 affordable|+7|Using cheaper parts we can make a better machine with almost similar price
-Sensing ability|0|since we are using only IR sensor for all machine sensing property is same for all.
+Sensing ability|0|since we are using only IR sensor for both machines sensing property remains same for all.
 accuracy|-4|The fall of rangoli is thicker so accuracy is reduced.
 Efficiency|+6|This machine is efficient enough than 4th design.
 Portable|+2|Machine can be moved anywhere without damaging it.
