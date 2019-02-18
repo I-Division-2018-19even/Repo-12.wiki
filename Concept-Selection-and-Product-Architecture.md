@@ -72,6 +72,7 @@ Material interaction|0|0|0
 Spatial interaction|0|0|0
 
 **Explanation:**
+ Since indication unit is the terminator unit of system there is no any energy,data,material or spatial interaction of this subsystem with other subsystems.
 
 Subsystem 3
 -
@@ -83,6 +84,7 @@ Material interaction|0|0|0
 Spatial interaction|0|0|0
 
 **Explanation:**
+ Here for stored rangoli and indication data is transferred from indication unit to disposal unit. otherwise this subsystem 3 is not interacted with any other subsystem.
 
 Subsystem 4
 -
@@ -94,3 +96,5 @@ Material interaction|0|0|0
 Spatial interaction|0|0|0
 
 **Explanation:**
+ In subsystem 4 the energy is only transferred for indication purpose which shows energy interaction between subsystem 4 and 2. But with subsystem 1 and 3 there in no any kind of energy interaction.
+ 
