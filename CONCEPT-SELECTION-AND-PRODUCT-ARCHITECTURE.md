@@ -33,7 +33,12 @@ Portable|2|+|0|+|
 Total||18|14|22|0
 
 # Selected Design
+
 ![design 3](https://user-images.githubusercontent.com/46932508/52909279-53034e00-32ac-11e9-8d8e-89fad93dcd33.JPG)
+
+## Clustering of glass box
+
+![](https://user-images.githubusercontent.com/46948118/52928097-13983880-3364-11e9-8ac6-ccba59186ddd.PNG)
 
 ## Sub system Identfied
 1. Input And Memory Unit
