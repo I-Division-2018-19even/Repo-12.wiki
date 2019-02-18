@@ -43,7 +43,7 @@ Sr. No.|User interaction|System behavior
 ![](https://user-images.githubusercontent.com/46948118/52927736-ff533c00-3361-11e9-9725-032c13dae37a.PNG)
 
 
-## Morphologocal chart
+## Morphological chart
 
 ![](https://user-images.githubusercontent.com/46948118/52927862-97e9bc00-3362-11e9-85fa-f7b84c6ff4a8.PNG)
 
