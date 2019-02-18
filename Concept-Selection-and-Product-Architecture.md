@@ -38,23 +38,23 @@ Total||20|14|22|0
 
 Objective|score given|Justification
 |-|-|-|
-User friendly|+9|
-affordable|+7|
-Sensing ability|0|
-accuracy|-4|
-Efficiency|+6|
-Portable|+2|
+User friendly|+9|It can be handled more easily as compare to 4th design. 
+affordable|+7|Using cheaper parts we can make a better machine with almost similar price
+Sensing ability|0|since we are using only IR sensor for all machine sensing property is same for all.
+accuracy|-4|The fall of rangoli is thicker so accuracy is reduced.
+Efficiency|+6|This machine is efficient enough than 4th design.
+Portable|+2|Machine can be moved anywhere without damaging it.
 
 ### Design 2
 
 Objective|score given|Justification
 |-|-|-|
-User friendly|+9|
-affordable|0|
-Sensing ability|-5|
-accuracy|+4|
-Efficiency|+6|
-Portable|0|
+User friendly|+9|As similar to first design only it can be handles easily without harming anyone.
+affordable|0|Production of this machine costs almost same as 4th machine costs.
+Sensing ability|-5|This machine has IR sensor on upper part due to which Rangoli Funnel may damage IR sensing causing sensing deficiency.
+accuracy|+4|The rangoli will remain constant and thin which will make it accurate.
+Efficiency|+6|Even this machine has better efficiency than 4th machine.
+Portable|0|Both the machine are comparatively equal in portability. 
 
 ### Design 3
 
