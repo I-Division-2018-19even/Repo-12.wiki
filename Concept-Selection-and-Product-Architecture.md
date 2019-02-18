@@ -144,3 +144,13 @@ Spatial interaction|0|0|0
 **Explanation:**
  In subsystem 4 the energy is only transferred for indication purpose which shows energy interaction between subsystem 4 and 2. But with subsystem 1 and 3 there in no any kind of energy interaction. When any obstacle is sensed subsystem 4 sends signal to subsystem to stop motion and sends signal to subsystem 2 to indicate the issue therefore there is a flow of data from subsystem 4 to subsystems 1 and 3
  
+# Functional tree Vs Component hierarchy
+Sr.NO.|Function|Components
+-|-|-
+1.|Energy input|battery
+2.|Storage unit|Funnel
+3.|Signal|wireless device
+4.|Rangoli dropping|Servo motor
+5.|Mechanism|Belt mechanism
+6.|Indication|light
+7.|Termination Indication|LED bulb
