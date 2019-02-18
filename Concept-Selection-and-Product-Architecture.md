@@ -53,7 +53,7 @@ User friendly|+9|As similar to first design only it can be handles easily withou
 affordable|0|Production of this machine costs almost same as 4th machine costs.
 Sensing ability|-5|This machine has IR sensor on upper part due to which Rangoli Funnel may damage IR sensing causing sensing deficiency.
 accuracy|+4|The rangoli will remain constant and thin which will make it accurate.
-Efficiency|+6|Even this machine has better efficiency than 4th machine.
+Efficiency|+6|This machine has better efficiency than 4th machine.
 Portable|0|Both the machine are comparatively equal in portability. 
 
 ### Design 3
