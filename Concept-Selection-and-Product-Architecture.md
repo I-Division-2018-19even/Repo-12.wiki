@@ -64,8 +64,8 @@ User friendly|+18|The most useful machine handles so easily that it can be opera
 affordable|-7|Since it is most useful,the parts being used for making are of good quality with durability which costs more compare to other material
 Sensing ability|-5|This machine 
 accuracy|+8|The falling of rangoli is maintained continuously and thickness is also better than other machines.
-Efficiency|+6|
-Portable|0|
+Efficiency|+6|This machine is efficient enough than 4th design.
+Portable|0|Both the machine are comparatively equal in portability. 
 
 ### Design 4
 
