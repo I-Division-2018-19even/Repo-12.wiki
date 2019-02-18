@@ -52,12 +52,16 @@ Subsystem 1
 Interactions|Sub System 2|Sub System 3|Sub System 4
 -|-|-|-
 Energy interaction|1|1|1
-Data interaction|1|1|0
+Data interaction|1|1|1
 Material interaction|0|0|0
 Spacial interaction|0|0|0
 
 **Explanation:**
-
+ In the indication of light some amount of electrical energy is required,for storage and passing of Rangoli the system uses the input energy and for sensing property the stored code is required due to these all things there is Energy interaction between subsystem 1 and subsystem 2,3 and 4.
+ The data is stored in arduino mega which comes under memory unit. From this subsystem data is transferred to all other subsystems for various purpose like indication,disposal and sensing properties. This is how subsystem 1 is linked with other subsystems using Data interaction.
+ There is no any kind of spatial interaction between subsystem 1 and other subsystems.
+ There is no any kind of material interaction between subsystem 1 and other subsystems because subsystem 1 contains only memory storage due to which no material interaction occurs.
+  
 Subsystem 2
 -
 Interactions|Sub System 1|Sub System 3|Sub System 4
