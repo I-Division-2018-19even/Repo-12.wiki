@@ -32,6 +32,52 @@ Portable|2|+|0|+|
 -Score||4|5|12|0
 Total||18|14|22|0
 
+## Justification
+
+### Design 1
+
+Objective|score given|Justification
+|-|-|-|
+User friendly|+9|
+affordable|0|
+Sensing ability|+5|
+accuracy|-4|
+Efficiency|+6|
+Portable|+2|
+
+### Design 2
+
+Objective|score given|Justification
+|-|-|-|
+User friendly|+9|
+affordable|0|
+Sensing ability|-5|
+accuracy|+4|
+Efficiency|+6|
+Portable|0|
+
+### Design 3
+
+Objective|score given|Justification
+|-|-|-|
+User friendly|+18|
+affordable|-7|
+Sensing ability|-5|
+accuracy|+8|
+Efficiency|+6|
+Portable|0|
+
+### Design 4
+
+Objective|score given|Justification
+|-|-|-|
+User friendly|0|Datum
+affordable|0|Datum
+Sensing ability|0|Datum
+accuracy|0|Datum
+Efficiency|0|Datum
+Portable|0|Datum
+
 # Selected Design
 
 ![design 3](https://user-images.githubusercontent.com/46932508/52909279-53034e00-32ac-11e9-8d8e-89fad93dcd33.JPG)
