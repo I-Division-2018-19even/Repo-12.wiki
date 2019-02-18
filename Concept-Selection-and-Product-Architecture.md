@@ -23,14 +23,14 @@ Sr. No|Objective|Weights
 Objectives|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 User friendly|9|+|+|++|Datum
-Affordable|7|0|0|-|Datum
-Sensing ability|5|+|-|-|Datum
+Affordable|7|+|0|-|Datum
+Sensing ability|5|0|-|-|Datum
 Accuracy|4|-|+|++|Datum
 Efficiency|6|+|+|+|Datum
 Portable|2|+|0|+|
-+Score||22|19|34|0
++Score||24|19|34|0
 -Score||4|5|12|0
-Total||18|14|22|0
+Total||20|14|22|0
 
 ## Justification
 
