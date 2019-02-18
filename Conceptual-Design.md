@@ -59,6 +59,6 @@ Sr. No.|User interaction|System behavior
 
 ### Design 4
 
-![](https://user-images.githubusercontent.com/46948071/52683468-e5cc8180-2f68-11e9-92be-dd622d80092a.jpg)
+![design 4](https://user-images.githubusercontent.com/46948118/52935970-df7f4080-3380-11e9-8c42-d287eb8118f2.jpeg)
 
 
