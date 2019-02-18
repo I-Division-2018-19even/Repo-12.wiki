@@ -54,7 +54,7 @@ Interactions|Sub System 2|Sub System 3|Sub System 4
 Energy interaction|1|1|1
 Data interaction|1|1|1
 Material interaction|0|0|0
-Spacial interaction|0|0|0
+Spatial interaction|0|0|0
 
 **Explanation:**
  In the indication of light some amount of electrical energy is required,for storage and passing of Rangoli the system uses the input energy and for sensing property the stored code is required due to these all things there is Energy interaction between subsystem 1 and subsystem 2,3 and 4.
@@ -69,7 +69,7 @@ Interactions|Sub System 1|Sub System 3|Sub System 4
 Energy interaction|0|0|0
 Data interaction|0|0|0
 Material interaction|0|0|0
-Spacial interaction|0|0|0
+Spatial interaction|0|0|0
 
 **Explanation:**
 
@@ -80,7 +80,7 @@ Interactions|Sub System 1|Sub System 2|Sub System 4
 Energy interaction|0|0|0
 Data interaction|0|1|0
 Material interaction|0|0|0
-Spacial interaction|0|0|0
+Spatial interaction|0|0|0
 
 **Explanation:**
 
@@ -91,6 +91,6 @@ Interactions|Sub System 1|Sub System 2|Sub System 3
 Energy interaction|0|1|0
 Data interaction|1|1|1
 Material interaction|0|0|0
-Spacial interaction|0|0|0
+Spatial interaction|0|0|0
 
 **Explanation:**
