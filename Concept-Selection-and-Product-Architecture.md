@@ -130,17 +130,17 @@ Material interaction|0|0|0
 Spatial interaction|0|0|0
 
 **Explanation:**
- Here for stored rangoli and indication data is transferred from indication unit to disposal unit. otherwise this subsystem 3 is not interacted with any other subsystem.
+ Here for stored rangoli and indication data is transferred from indication unit to disposal unit. otherwise this subsystem 3 is not interact with any other subsystem.
 
 Subsystem 4
 -
 Interactions|Sub System 1|Sub System 2|Sub System 3
 -|-|-|-
 Energy interaction|0|1|0
-Data interaction|1|1|1
+Data interaction|1|0|1
 Material interaction|0|0|0
 Spatial interaction|0|0|0
 
 **Explanation:**
- In subsystem 4 the energy is only transferred for indication purpose which shows energy interaction between subsystem 4 and 2. But with subsystem 1 and 3 there in no any kind of energy interaction.
+ In subsystem 4 the energy is only transferred for indication purpose which shows energy interaction between subsystem 4 and 2. But with subsystem 1 and 3 there in no any kind of energy interaction. When any obstacle is sensed subsystem 4 sends signal to subsystem to stop motion and sends signal to subsystem 2 to indicate the issue therefore there is a flow of data from subsystem 4 to subsystems 1 and 3
  
