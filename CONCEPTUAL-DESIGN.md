@@ -34,29 +34,28 @@ Sr. No.|User interaction|System behavior
 4.|Choosing pattern|Drawing chosen pattern
 5.|Reloading(If necessary)|Store a Rangoli
 
+## Functinal tree
 
+![](https://user-images.githubusercontent.com/46948118/52927602-75a36e80-3361-11e9-8e50-01de6f44bdf9.PNG)
 
-# Glass box
+##  Glass box
 
-![](https://user-images.githubusercontent.com/46948118/52681875-85871100-2f63-11e9-8b38-82a200b6ff1a.PNG)
+![](https://user-images.githubusercontent.com/46948118/52927736-ff533c00-3361-11e9-9725-032c13dae37a.PNG)
 
 
 ## Morphologocal chart
 
-![capture](https://user-images.githubusercontent.com/46932508/52683129-e4e72000-2f67-11e9-96b9-cdc91793ab71.PNG)
+![](https://user-images.githubusercontent.com/46948118/52927862-97e9bc00-3362-11e9-85fa-f7b84c6ff4a8.PNG)
 
-
-# Conceptual designs
-## Design 1
+## Conceptual designs
+### Design 1
 ![design q](https://user-images.githubusercontent.com/46932508/52909277-526ab780-32ac-11e9-928e-f970e76a74ce.JPG)
 
-## Design 2
+### Design 2
 ![design 2](https://user-images.githubusercontent.com/46932508/52909278-53034e00-32ac-11e9-8941-c8694ab58235.JPG)
 
-## Design 3
+### Design 3
 ![design 3](https://user-images.githubusercontent.com/46932508/52909279-53034e00-32ac-11e9-8d8e-89fad93dcd33.JPG)
-
-
 
 ### Design 4
 
