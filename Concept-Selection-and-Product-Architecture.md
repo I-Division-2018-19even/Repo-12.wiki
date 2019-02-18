@@ -60,10 +60,10 @@ Portable|0|Both the machine are comparatively equal in portability.
 
 Objective|score given|Justification
 |-|-|-|
-User friendly|+18|
-affordable|-7|
-Sensing ability|-5|
-accuracy|+8|
+User friendly|+18|The most useful machine handles so easily that it can be operates only on just few commands.
+affordable|-7|Since it is most useful,the parts being used for making are of good quality with durability which costs more compare to other material
+Sensing ability|-5|This machine 
+accuracy|+8|The falling of rangoli is maintained continuously and thickness is also better than other machines.
 Efficiency|+6|
 Portable|0|
 
