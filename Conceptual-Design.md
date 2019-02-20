@@ -40,7 +40,7 @@ Sr. No.|User interaction|System behavior
 
 ##  Glass box
 
-![](https://user-images.githubusercontent.com/46948118/52927736-ff533c00-3361-11e9-9725-032c13dae37a.PNG)
+![](https://user-images.githubusercontent.com/46948118/53064228-11adb100-34ed-11e9-87c1-e2d765188c9d.PNG)
 
 
 ## Morphological chart
