@@ -84,7 +84,7 @@ Portable|0|Datum
 
 ## Clustering of glass box
 
-![](https://user-images.githubusercontent.com/46948118/52943671-a7352d80-3393-11e9-86ae-9558da765955.PNG)
+![](https://user-images.githubusercontent.com/46948118/53064291-47eb3080-34ed-11e9-97ee-3e3709381f24.PNG)
 
 ## Sub system Identfied
 1. Input And Memory Unit
