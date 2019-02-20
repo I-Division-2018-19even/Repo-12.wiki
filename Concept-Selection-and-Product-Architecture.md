@@ -84,7 +84,8 @@ Portable|0|Datum
 
 ## Clustering of glass box
 
-![](https://user-images.githubusercontent.com/46948118/53064291-47eb3080-34ed-11e9-97ee-3e3709381f24.PNG)
+![r3 - clustering of glass box 4](https://user-images.githubusercontent.com/46948118/53069602-90611900-3502-11e9-9c8f-2aa49d59ab5c.PNG)
+
 
 ## Sub systems Identified
 1. Control Unit
