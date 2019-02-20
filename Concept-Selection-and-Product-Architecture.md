@@ -89,13 +89,13 @@ Portable|0|Datum
 ## Sub system Identfied
 1. Input And Memory Unit
 2. Indication Unit
-3. Storage and Disposal unit
+3. Storage and disposal unit
 4. Sensing Module
 
 ## Justification
-Subsystem 1
+Subsystem 1 - Input and memory unit
 -
-Interactions|Sub System 2|Sub System 3|Sub System 4
+Interactions|Indication Unit|Storage and disposal unit|Sensing Module
 -|-|-|-
 Energy interaction|1|1|1
 Data interaction|1|1|1
@@ -108,9 +108,9 @@ Spatial interaction|0|0|0
  There is no any kind of spatial interaction between subsystem 1 and other subsystems.
  There is no any kind of material interaction between subsystem 1 and other subsystems because subsystem 1 contains only memory storage due to which no material interaction occurs.
   
-Subsystem 2
+Subsystem 2 - Indication Unit
 -
-Interactions|Sub System 1|Sub System 3|Sub System 4
+Interactions|Input and memory unit|Storage and disposal unit|Sensing Module
 -|-|-|-
 Energy interaction|0|0|0
 Data interaction|0|0|0
@@ -120,9 +120,9 @@ Spatial interaction|0|0|0
 **Explanation:**
  Since indication unit is the terminator unit of system there is no any energy,data,material or spatial interaction of this subsystem with other subsystems.
 
-Subsystem 3
+Subsystem 3 - Storage and disposal unit
 -
-Interactions|Sub System 1|Sub System 2|Sub System 4
+Interactions|Input and memory unit|Indication Unit|Sensing Module
 -|-|-|-
 Energy interaction|0|0|0
 Data interaction|0|1|0
@@ -132,9 +132,9 @@ Spatial interaction|0|0|0
 **Explanation:**
  Here for stored rangoli and indication data is transferred from indication unit to disposal unit. otherwise this subsystem 3 is not interact with any other subsystem.
 
-Subsystem 4
+Subsystem 4 - Sensing Module
 -
-Interactions|Sub System 1|Sub System 2|Sub System 3
+Interactions|Input and memory unit|Indication Unit|Storage and disposal unit
 -|-|-|-
 Energy interaction|0|1|0
 Data interaction|1|0|1
