@@ -86,63 +86,46 @@ Portable|0|Datum
 
 ![](https://user-images.githubusercontent.com/46948118/53064291-47eb3080-34ed-11e9-97ee-3e3709381f24.PNG)
 
-## Sub system Identfied
-1. Input And Memory Unit
-2. Indication Unit
-3. Storage and disposal unit
-4. Sensing Module
+## Sub systems Identified
+1. Control Unit
+2. Storage and Disposal Unit
+3. Movement Unit
 
 ## Justification
-Subsystem 1 - Input and memory unit
+Subsystem 1 - Control Unit
 -
-Interactions|Indication Unit|Storage and disposal unit|Sensing Module
--|-|-|-
-Energy interaction|1|1|1
-Data interaction|1|1|1
-Material interaction|0|0|0
-Spatial interaction|0|0|0
+Interactions|Storage and Disposal Unit|Movement Unit
+-|-|-
+Energy interaction|1|1
+Data interaction|1|1
+Material interaction|0|0
+Spatial interaction|0|0
 
 **Explanation:**
- In the indication of light some amount of electrical energy is required,for storage and passing of Rangoli the system uses the input energy and for sensing property the stored code is required due to these all things there is Energy interaction between subsystem 1 and subsystem 2,3 and 4.
- The data is stored in arduino mega which comes under memory unit. From this subsystem data is transferred to all other subsystems for various purpose like indication,disposal and sensing properties. This is how subsystem 1 is linked with other subsystems using Data interaction.
- There is no any kind of spatial interaction between subsystem 1 and other subsystems.
- There is no any kind of material interaction between subsystem 1 and other subsystems because subsystem 1 contains only memory storage due to which no material interaction occurs.
-  
-Subsystem 2 - Indication Unit
+
+Subsystem 2 - Storage and Disposal Unit
 -
-Interactions|Input and memory unit|Storage and disposal unit|Sensing Module
--|-|-|-
-Energy interaction|0|0|0
-Data interaction|0|0|0
-Material interaction|0|0|0
-Spatial interaction|0|0|0
+Interactions|Control Unit|Movement Unit
+-|-|-
+Energy interaction|1|0
+Data interaction|1|0
+Material interaction|0|1|
+Spatial interaction|0|1
 
 **Explanation:**
- Since indication unit is the terminator unit of system there is no any energy,data,material or spatial interaction of this subsystem with other subsystems.
 
-Subsystem 3 - Storage and disposal unit
+
+Subsystem 3 - Movement Unit
 -
-Interactions|Input and memory unit|Indication Unit|Sensing Module
--|-|-|-
-Energy interaction|0|0|0
-Data interaction|0|1|0
-Material interaction|0|0|0
-Spatial interaction|0|0|0
+Interactions|Control Unit|Storage and Disposal Unit
+-|-|-
+Energy interaction|1|0
+Data interaction|1|0
+Material interaction|0|1
+Spatial interaction|0|1
 
 **Explanation:**
- Here for stored rangoli and indication data is transferred from indication unit to disposal unit. otherwise this subsystem 3 is not interact with any other subsystem.
 
-Subsystem 4 - Sensing Module
--
-Interactions|Input and memory unit|Indication Unit|Storage and disposal unit
--|-|-|-
-Energy interaction|0|1|0
-Data interaction|1|0|1
-Material interaction|0|0|0
-Spatial interaction|0|0|0
-
-**Explanation:**
- In subsystem 4 the energy is only transferred for indication purpose which shows energy interaction between subsystem 4 and 2. But with subsystem 1 and 3 there in no any kind of energy interaction. When any obstacle is sensed subsystem 4 sends signal to subsystem to stop motion and sends signal to subsystem 2 to indicate the issue therefore there is a flow of data from subsystem 4 to subsystems 1 and 3
  
 # Functional tree Vs Component hierarchy
 Sr.NO.|Function|Components
