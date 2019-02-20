@@ -114,7 +114,7 @@ Material interaction|0|1|
 Spatial interaction|0|1
 
 **Explanation:**
- For storage and disposal the energy and codes is required which are taken from control unit therefor there is energy and data interaction between these subsystems.then passing of rangoli is there by storage unit to movement unit and movement of container is also there ,therefor Material and spatial interaction happens between storage and movement unit. There is no any kind of material and spatial interaction between control unit and storage unit.
+ For storage and disposal the energy and codes is required which are taken from control unit therefor there is energy and data interaction between these subsystems.then passing of rangoli is there by storage unit to movement unit and movement of container is also there ,Therefor Material and spatial interaction happens between storage and movement unit. There is no any kind of material and spatial interaction between control unit and storage unit.
 
 Subsystem 3 - Movement Unit
 -
@@ -126,6 +126,8 @@ Material interaction|0|1
 Spatial interaction|0|1
 
 **Explanation:**
+For storage and disposal the energy and codes is required which are taken from control unit therefor there is energy and data interaction between these subsystems.then passing of rangoli is there by storage unit to movement unit and movement of container is also there ,Therefor Material and spatial interaction happens between storage and movement unit. There is no any kind of material and spatial interaction between control unit and storage unit.
+
  
  
 # Functional tree Vs Component hierarchy
