@@ -102,6 +102,7 @@ Material interaction|0|0
 Spatial interaction|0|0
 
 **Explanation:**
+ The control system consists of the input unit  such as electrical energy and codes. For storage and disposal unit and Movement unit energy is required due to which there is energy interaction between these two subsystems with control unit. The codes stored in control unit are used for movement of container and for disposal of Rangoli so there is data interaction between Control unit and Other two subsystems. There is no any kind of material and spatial interaction between control unit and other two units because control unit consists of only invisible data.
 
 Subsystem 2 - Storage and Disposal Unit
 -
@@ -113,7 +114,7 @@ Material interaction|0|1|
 Spatial interaction|0|1
 
 **Explanation:**
-
+ For storage and disposal the energy and codes is required which are taken from control unit therefor there is energy and data interaction between these subsystems.then passing of rangoli is there by storage unit to movement unit and movement of container is also there ,therefor Material and spatial interaction happens between storage and movement unit. There is no any kind of material and spatial interaction between control unit and storage unit.
 
 Subsystem 3 - Movement Unit
 -
@@ -125,7 +126,7 @@ Material interaction|0|1
 Spatial interaction|0|1
 
 **Explanation:**
-
+ 
  
 # Functional tree Vs Component hierarchy
 Sr.NO.|Function|Components
