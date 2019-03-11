@@ -11,6 +11,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 1|LED bulb|-|-|2|-|
 2|IR Sensor|-|-|1|-|
 3|Connecting wires|-|-|-|-|
+4|Micro controller|-|Arduino mega 2560|1|-|
 
 
 ## Subsystem 2
@@ -23,10 +24,11 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
-1|DC Motor|-|-|2|-|
+1|DC Motor|-|30 or 60 rppm|2|-|
 2|Relay Module|-|-|2|-|
 3|Power supply|-|-|1|-|
 4|Connecting wires|-|-|-|-|
+5|Micro controller|-|Arduino mega 2560|1|-|
 
 ## Subsystem 3
 
@@ -43,3 +45,4 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 3|Hx711 module|-|-|-|1|-|
 4|Connecting wires|-|-|-|-|-|
 5|LED bulb|-|-|1|-|
+6|Micro controller|-|Arduino mega 2560|1|-|
