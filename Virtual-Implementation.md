@@ -4,14 +4,29 @@
 
 ![circuit 1](https://user-images.githubusercontent.com/46948118/54106100-1b934780-43fb-11e9-8ba4-0bf0ff4fe75a.PNG)
 
+### Bill of materials
+
+Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-|-|-|-|-|-|
+
 ## Subsystem 2
 
 ### Circuit diagram
 
 ![circuit 2](https://user-images.githubusercontent.com/46948118/54106147-3cf43380-43fb-11e9-8845-30fcfa601298.PNG)
 
+### Bill of materials
+
+Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-|-|-|-|-|-|
+
 ## Subsystem 3
 
 ### Circuit diagram
 
 ![circuit 3](https://user-images.githubusercontent.com/46948118/54106164-4bdae600-43fb-11e9-9e7b-71d71be253d4.PNG)
+
+### Bill of materials
+
+Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-|-|-|-|-|-|
