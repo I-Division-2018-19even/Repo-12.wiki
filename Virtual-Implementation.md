@@ -8,6 +8,10 @@
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
+1|LED bulb|-|-|2|-|
+2|IR Sensor|-|-|1|-|
+3|Connecting wires|-|-|-|-|
+
 
 ## Subsystem 2
 
