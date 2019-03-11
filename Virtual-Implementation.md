@@ -19,6 +19,10 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
+1|DC Motor|-|-|2|-|
+2|Relay Module|-|-|2|-|
+3|Power supply|-|-|1|-|
+4|Connecting wires|-|-|-|-|
 
 ## Subsystem 3
 
