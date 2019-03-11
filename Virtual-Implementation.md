@@ -38,3 +38,8 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
+1|Servo motor|-|Toy servo SG90|1|-|
+2|Load cell|-|-|scale YZC 131|1|-|
+3|Hx711 module|-|-|-|1|-|
+4|Connecting wires|-|-|-|-|-|
+5|LED bulb|-|-|1|-|
