@@ -4,6 +4,10 @@
 
 ![circuit 1](https://user-images.githubusercontent.com/46948118/54106100-1b934780-43fb-11e9-8ba4-0bf0ff4fe75a.PNG)
 
+### Flow chart
+
+![Table 1](https://user-images.githubusercontent.com/46948118/54109907-f952f700-4405-11e9-8247-e1c21afb27d8.PNG)
+
 ### Bill of materials
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
