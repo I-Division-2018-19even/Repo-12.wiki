@@ -1,4 +1,5 @@
 ## Subsystem 1
+Control unit
 
 ### Circuit diagram
 
@@ -19,10 +20,15 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 
 ## Subsystem 2
+Movement unit
 
 ### Circuit diagram
 
 ![circuit 2](https://user-images.githubusercontent.com/46948118/54106147-3cf43380-43fb-11e9-8845-30fcfa601298.PNG)
+
+### Flow chart
+
+<img width="400" alt="flow1" src="https://user-images.githubusercontent.com/46948071/54112253-beec5880-440b-11e9-9d7a-e9f4dbdebb8a.PNG">
 
 ### Bill of materials
 
@@ -35,6 +41,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 5|Micro controller|-|Arduino mega 2560|1|-|
 
 ## Subsystem 3
+Storage and disposal unit
 
 ### Circuit diagram
 
