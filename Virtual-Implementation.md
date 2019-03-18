@@ -15,7 +15,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 |-|-|-|-|-|-|
 1|LED bulb|-|-|2|-|
 2|IR Sensor|-|-|1|-|
-3|Connecting wires|-|-|-|-|
+3|Connecting wires|-|-|20(approx.)|-|
 4|Micro controller|-|Arduino mega 2560|1|-|
 5|Resistor|-|220-1k ohm|2|-|
 
