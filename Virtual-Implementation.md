@@ -9,8 +9,6 @@
 
 ![Table 1](https://user-images.githubusercontent.com/46948118/54109907-f952f700-4405-11e9-8247-e1c21afb27d8.PNG)
 
-## Virtual design
-
 ### Bill of materials
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
@@ -23,7 +21,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 
 ## Subsystem 2
-Movement unit
+# Movement unit
 
 ### Circuit diagram
 
@@ -32,6 +30,10 @@ Movement unit
 ### Flow chart
 
 <img width="400" alt="flow1" src="https://user-images.githubusercontent.com/46948071/54112253-beec5880-440b-11e9-9d7a-e9f4dbdebb8a.PNG">
+
+# Virtual design
+
+![movement](https://user-images.githubusercontent.com/46932508/54517872-e356b080-4988-11e9-9fa3-e09379861f1a.PNG)
 
 ### Bill of materials
 
@@ -44,11 +46,15 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 5|Micro controller|-|Arduino mega 2560|1|-|
 
 ## Subsystem 3
-Storage and disposal unit
+# Storage and disposal unit
 
 ### Circuit diagram
 
 ![circuit 3](https://user-images.githubusercontent.com/46948118/54106164-4bdae600-43fb-11e9-9e7b-71d71be253d4.PNG)
+
+## Virtual Design
+
+![storage](https://user-images.githubusercontent.com/46932508/54517873-e356b080-4988-11e9-9358-d19b9f6248c5.PNG)
 
 ### Bill of materials
 
@@ -60,3 +66,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 4|Connecting wires|-|-|-|-|-|
 5|LED bulb|-|-|1|-|
 6|Micro controller|-|Arduino mega 2560|1|-|
+
+## Final Virtual Implementation
+
+![final desigh](https://user-images.githubusercontent.com/46932508/54517874-e3ef4700-4988-11e9-8dd6-9595fcd3ce74.PNG)
