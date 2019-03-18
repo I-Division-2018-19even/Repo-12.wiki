@@ -17,7 +17,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 2|IR Sensor|-|-|1|-|
 3|Connecting wires|-|-|20(approx.)|-|
 4|Micro controller|-|Arduino mega 2560|1|-|
-5|Resistor|-|220-1k ohm|2|-|
+5|Resistor|-|220-1000 ohm|2|-|
 
 
 ## Subsystem 2
@@ -39,11 +39,17 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
-1|DC Motor|-|30 or 60 rppm|2|-|
+1|DC Motor|-|30 or 60 rpm|2|-|
 2|Relay Module|-|-|2|-|
 3|Power supply|-|-|1|-|
 4|Connecting wires|-|-|-|-|
 5|Micro controller|-|Arduino mega 2560|1|-|
+6|Base|Acrylic sheet|45cm*4cm|4|-|
+7|Pulley|wooden|diameter=4cm|6|-| 
+8|L-clamps|Aluminium|-|4|-|
+9|Base holder|Aluminium|-|4|-|
+10|Cylindrical rod|Steel|45cm|1|-|
+11|moving panel|acrylic sheet|50cm*5cm|1|-|
 
 ## Subsystem 3
 # Storage and disposal unit
