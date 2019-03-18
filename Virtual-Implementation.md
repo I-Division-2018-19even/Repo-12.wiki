@@ -3,7 +3,7 @@ Control unit
 
 ### Circuit diagram
 
-![circuit 1](https://user-images.githubusercontent.com/46948118/54106100-1b934780-43fb-11e9-8ba4-0bf0ff4fe75a.PNG)
+![circuit 1 1](https://user-images.githubusercontent.com/46948118/54517061-b99c8a00-4986-11e9-9de8-84cc649202eb.PNG)
 
 ### Flow chart
 
