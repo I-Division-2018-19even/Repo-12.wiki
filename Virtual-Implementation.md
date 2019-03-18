@@ -66,12 +66,16 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 
 Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
-1|Servo motor|-|Toy servo SG90|1|-|
-2|Load cell|-|-|scale YZC 131|1|-|
+1|Servo motor|-| Servo SG90|1|-|
+2|Load cell|-|scale YZC 131|1|-|
 3|Hx711 module|-|-|-|1|-|
 4|Connecting wires|-|-|-|-|-|
 5|LED bulb|-|-|1|-|
 6|Micro controller|-|Arduino mega 2560|1|-|
+7|Funnel|Plastic|500gm|1|-|
+8|Funnel holder|Plastic|-|1|-|
+9|L-clamp|Aluminium|-|1|-|
+10|Pipe|PVC|-|1|-|
 
 ## Final Virtual Implementation
 
