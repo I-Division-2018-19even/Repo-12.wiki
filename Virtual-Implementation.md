@@ -1,5 +1,5 @@
 ## Subsystem 1
-Control unit
+# Control unit
 
 ### Circuit diagram
 
@@ -8,6 +8,8 @@ Control unit
 ### Flow chart
 
 ![Table 1](https://user-images.githubusercontent.com/46948118/54109907-f952f700-4405-11e9-8247-e1c21afb27d8.PNG)
+
+## Virtual design
 
 ### Bill of materials
 
