@@ -17,6 +17,7 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 2|IR Sensor|-|-|1|-|
 3|Connecting wires|-|-|-|-|
 4|Micro controller|-|Arduino mega 2560|1|-|
+5|Resistor|-|220-1k ohm|2|-|
 
 
 ## Subsystem 2
