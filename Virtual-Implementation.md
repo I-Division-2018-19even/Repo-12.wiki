@@ -75,7 +75,8 @@ Sl.no|Part name|Material with which the part is made up of|Description about the
 7|Funnel|Plastic|500gm|1|-|
 8|Funnel holder|Plastic|-|1|-|
 9|L-clamp|Aluminium|-|1|-|
-10|Pipe|PVC|-|1|-|
+10|Small Pipe|PVC|-|1|-|
+11|Funnel Blocker|Acrylic sheet|-|1|-|
 
 ## Final Virtual Implementation
 
