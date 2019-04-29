@@ -12,7 +12,7 @@ DC motors|Off the shelf|-|-|
 L289 motor driver|Off the shelf|-|-|
 Connecting wires|Off the shelf|-|-|
 c channel|Off the shelf|Aluminium|-|
-Nylon tube|Off the shelf|Nylon|-|
+Nylon rod|Off the shelf|Nylon|-|
 Metal pipe|Off the shelf|Aluminium|-|
 Pulleys|Off the shelf|Wood|-|
 Support for base|off the shelf|Aluminium|-|
@@ -27,7 +27,3 @@ Energy interaction|1|0
 Data interaction|1|0
 Material interaction|0|1
 Spatial interaction|0|1
-
-## Program
-
-## Built Sub-System photo
