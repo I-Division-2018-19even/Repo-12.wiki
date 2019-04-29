@@ -1,7 +1,7 @@
 # Building Phase
 
 ## Sub System Name: 
-Movement Unit
+Storage and control unit
 
 ## Fabrication Plan
 Part name|Off the shelf or Hand-made|Type of material|Fabrication process if needed|
@@ -68,5 +68,3 @@ char x=Serial.read();
 }
 
 }
-
-## Built Sub-System photo
