@@ -68,3 +68,9 @@ char x=Serial.read();
 }
 
 }
+ ## Testing Phase 
+Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual output after testing|Pass/Fail
+|-|-|-|-|-|
+funnel for storage|checking for spillage by testing sub-system 1 |proper storage of rangoli without spilling|proper storage of rangoli without spilling|pass|
+code for servo motor|checking for spillage by testing sub-system 1|proper dropping of rangoli|proper dropping of rangoli|pass|
+code for servo|checking thickness of rangoli by testing sub-system 1|even thickness of rangoli|uneven thickness of rangoli|fail
