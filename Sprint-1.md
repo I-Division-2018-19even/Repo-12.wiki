@@ -31,3 +31,9 @@ Spatial interaction|0|1
 ## Physical Implementation
 
 ![sprint 1](https://user-images.githubusercontent.com/46932508/57215879-dca0fd00-700b-11e9-8a09-ef92c169e51d.jpg)
+
+## Testing Phase 
+Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual output after testing|Pass/Fail
+|-|-|-|-|-|
+code |running the code|movement in x-axis|movement in x-axis|movement in x-axis|pass
+code |running the code|movement in y-axis|movement in y-axis|movement in x-axis|pass
